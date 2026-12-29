@@ -1,0 +1,88 @@
+{
+  "fill": {
+    "linear-gradient": [
+      "srgb:0.07800,0.36000,0.27000,1.00000",
+      "srgb:0.01600,0.13000,0.11500,1.00000"
+    ]
+  },
+  "groups": [
+    {
+      "name": "Leaves",
+      "layers": [
+        {
+          "image-name": "leaves.svg",
+          "name": "leaves"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    },
+    {
+      "name": "Vine",
+      "layers": [
+        {
+          "image-name": "vine-front.svg",
+          "name": "vine-front"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    },
+    {
+      "name": "Window",
+      "layers": [
+        {
+          "image-name": "frame.svg",
+          "name": "frame"
+        },
+        {
+          "image-name": "tabs.svg",
+          "name": "tabs",
+          "opacity": 0.5
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    },
+    {
+      "name": "Vine back",
+      "layers": [
+        {
+          "image-name": "vine-back.svg",
+          "name": "vine-back"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.3
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": [
+      "macOS"
+    ]
+  }
+}
